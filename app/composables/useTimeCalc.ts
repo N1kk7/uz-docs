@@ -120,13 +120,6 @@ function nightMinutesBetweenDates(startDate: any, startTime: any, endDate: any, 
 
 
 
-
-
-
-
-
-
-
   return {
     MINUTES_IN_DAY,
     timeToMinutes,
