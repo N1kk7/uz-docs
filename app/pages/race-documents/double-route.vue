@@ -20,13 +20,6 @@
         <b>{{ formatDuration(restData.availableRest) }}</b>
       </div>
 
-      
-
-
-
-
-
-      
       <div class="rest-block_row">
         <span>Відпочинок (не менше 3 год / половина зміни)</span>
         <b>{{ formatDuration(restData.rest) }}</b>
