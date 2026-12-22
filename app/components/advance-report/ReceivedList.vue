@@ -130,6 +130,11 @@ input {
     color: var(--error);
     border-color: var(--error);
   }
+
+
+
+
+  
 }
 
 
