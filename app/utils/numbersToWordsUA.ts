@@ -67,17 +67,6 @@ export function integerToWordsUa(value: number): string {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 export function amountToWordsUa(amount: number): string {
   const rounded = Math.round(amount * 100) / 100
   const uah = Math.floor(rounded)
