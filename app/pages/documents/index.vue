@@ -8,13 +8,6 @@
       <img class="page-header_logo" :src="LOGO" alt="УЗ" />
     </header>
 
-
-
-
-
-    
-
-
     <!-- <div class="notification">
       <div class="notification_message">
         <p>
